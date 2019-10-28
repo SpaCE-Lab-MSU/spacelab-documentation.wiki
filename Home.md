@@ -1,0 +1,36 @@
+Welcome to the 
+# spacelab-documentation wiki
+
+Please add pages by creating an entry in the contents below.  If you are unsure of the category, simply add in the miscellaneous category. This is an open, living, hyperlinked document.  All contributions from lab members are welcome and encouraged.  
+
+> _This is currently in very early stages, very very little is here.  Open to new content, ideas and suggestions_
+   
+## Contents
+
+### Data
+
+### Spatial Data Processing
+
+### Modeling
+
+### R tips
+
+### Python tips
+
+### MSU HPC
+
+### Google Cloud
+
+### Links to other Lab Resources
+
+##### Projects
+
+#### Other docs
+
+
+![worldimage](https://www.ibm.com/blogs/research/wp-content/uploads/2019/02/ibm-footer.jpg)
+
+
+
+
+
