@@ -7,6 +7,10 @@ Please add pages by creating an entry in the contents below.  If you are unsure 
    
 ## Contents
 
+### Projects
+
+#### [AquaXTerra](AquaXTerra-Project)
+
 ### Data
 
 ### Spatial Data Processing
