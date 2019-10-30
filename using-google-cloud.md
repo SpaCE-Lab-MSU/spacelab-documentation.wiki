@@ -92,4 +92,4 @@ pip install "pygdal==2.4.0.4"      #match pygdal version with gdal version
 ```  
 ### Getting geodiversity at point locations
 
-This Python script is our initial attempt at the analysis. Note that it is currently not very efficient and uses lots of memory!
+This [Python script](https://github.com/SpACE-plzlab/spacelab-documentation/blob/master/misc/radii_extraction.py) is our initial attempt at the analysis. Note that it is currently not very efficient and uses lots of memory!
