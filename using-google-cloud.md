@@ -14,51 +14,60 @@ In 2019 Phoebe and Annie applied to the [Google Cloud Research Credits program](
 This is a basic list of commands to get everything (Python, GDAL, etc.) installed on a Google Cloud instance. It was written in June 2019 and will get you set up for Python, but R may take more work. All commands are entered in the console.  
 
 _Python and Pip:_  
-`sudo apt-get update`  
-`sudo apt-get install python python-dev python3 python3-dev`  
-`sudo apt-get update`  
-`wget https://bootstrap.pypa.io/get-pip.py`  
-`sudo python get-pip.py`  
-`pip --version`  
+```
+sudo apt-get update   
+sudo apt-get install python python-dev python3 python3-dev    
+sudo apt-get update    
+wget https://bootstrap.pypa.io/get-pip.py    
+sudo python get-pip.py    
+pip --version    
+```
 
 _Virtualenv and Google Cloud Storage:_  
-`sudo pip install --upgrade virtualenv`  
-`virtualenv --python python3 py36`  
-`source py36/bin/activate`  
-`pip install google-cloud-storage`  
-`sudo apt-get update`  
-`deactivate`  
+```
+sudo pip install --upgrade virtualenv  
+virtualenv --python python3 py36  
+source py36/bin/activate  
+pip install google-cloud-storage  
+sudo apt-get update  
+deactivate  
+```
 
 _GDAL:_  
-`sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update`  
-`sudo apt-get update`  
-`sudo apt-get install gdal-bin`  
-`ogrinfo`  
-`source py36/bin/activate`  
-`sudo apt-get install libgdal-dev`  
-`sudo apt-get install python3-gdal`  
-`gdal-config –version` _(use returned version in place of 2.2.3.3 below)_   
-`sudo pip install pygdal==2.2.3.3` 
-_(see https://stackoverflow.com/questions/32066828/install-gdal-in-virtualenvwrapper-environment if error (use closest version listed instead))_  
+```
+sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update  
+sudo apt-get update  
+sudo apt-get install gdal-bin  
+ogrinfo  
+source py36/bin/activate  
+sudo apt-get install libgdal-dev  
+sudo apt-get install python3-gdal  
+gdal-config –version                 #use returned version in place of 2.2.3.3 in the line below   
+sudo pip install pygdal==2.2.3.3     #see https://stackoverflow.com/questions/32066828/install-gdal-in-virtualenvwrapper-environment if error (use closest version listed instead)  
+```
 
 _Other Python packages:_  
-`pip install numpy`  
-`pip install matplotlib`  
-`pip install pandas`  
-`pip install rasterio`  
-`pip install geopandas`  
+```
+pip install numpy  
+pip install matplotlib   
+pip install pandas  
+pip install rasterio  
+pip install geopandas  
+```
 
 _Mount storage bucket:_  
+```
 `deactivate`  
-`gcloud init` _(follow instructions here)_  
-`export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s``      
-`echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee /etc/apt/sources.list.d/gcsfuse.list`  
-`curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`  
-`sudo apt-get update`  
-`sudo apt-get install gcsfuse`  
-`mkdir /path/to/mount`  
-`gcsfuse example-bucket /path/to/mount`  
-`ls /path/to/mount`  
+`gcloud init`     #follow instructions  
+export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s`      
+echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee /etc/apt/sources.list.d/gcsfuse.list  
+curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -  
+sudo apt-get update  
+sudo apt-get install gcsfuse  
+mkdir /path/to/mount  
+gcsfuse example-bucket /path/to/mount  
+ls /path/to/mount  
+```
 
 _Set up access to bucket:_  
 create new account using gcloud init (e.g., plz-service)  
@@ -69,6 +78,8 @@ download service account json secret (or copy from bucket folder)
 run gcloud init again, linking the new account to the service account authorization  
 
 _Fix GDAL:_  
-`source py36/bin/activate`  
-`gdalinfo --version`  
-`pip install "pygdal==2.4.0.4"` _(match pygdal version with gdal version)_  
+```
+source py36/bin/activate  
+gdalinfo --version  
+pip install "pygdal==2.4.0.4"      #match pygdal version with gdal version
+```  
