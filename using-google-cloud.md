@@ -38,7 +38,7 @@ _GDAL:_
 `sudo apt-get install libgdal-dev`  
 `sudo apt-get install python3-gdal`  
 `gdal-config –version # use returned version in place of 2.2.3.3 below`  
-`sudo pip install pygdal==2.2.3.3 # see https://stackoverflow.com/questions/32066828/install-gdal-in-  virtualenvwrapper-environment if error (use closest version listed instead)`  
+`sudo pip install pygdal==2.2.3.3` _(see https://stackoverflow.com/questions/32066828/install-gdal-in-  virtualenvwrapper-environment if error (use closest version listed instead)) _  
 
 _Other Python packages:_  
 `pip install numpy`  
