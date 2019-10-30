@@ -7,9 +7,8 @@ Please add pages by creating an entry in the contents below.  If you are unsure 
    
 ## Contents
 
-### Some Links
-
-https://github.com/bioXgeo
+### Resources
+[Useful Resources for Learning Geospatial data analysis](Learning-Geospatial)
 
 
 ### Projects
@@ -27,6 +26,7 @@ D R A F T
 
 ### Spatial Data Processing
 
+
 ### Modeling
 
 ### R tips
@@ -41,9 +41,7 @@ D R A F T
 
 ### Links to other Lab Resources
 
-##### Projects
-
-#### Other docs
+https://github.com/bioXgeo
 
 
 ![worldimage](https://www.ibm.com/blogs/research/wp-content/uploads/2019/02/ibm-footer.jpg)
