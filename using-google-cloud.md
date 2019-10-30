@@ -7,6 +7,13 @@ In 2019 Phoebe and Annie applied to the [Google Cloud Research Credits program](
 
 ## 2019 GCP project
 
+### Overview
+Our initial use of GCP was to calculate geodiversity over regions surrounding field sites. We have many field sites (>40000 points) for a couple of different taxonomic groups, birds (Breeding Bird Survey) and trees (Forest Inventory and Analysis). At each site, we wanted to calculate the geodiversity within a circle of a given radius (e.g., 1000m, 10000m, 25000m) centered on the site. The ultimate goal of this study, once data are calculated, is to determine how geodiversity influences biodiversity at various scales.
+
+This project was an excellent fit for GCP because the process of extracting rasters over many circles across an entire country or continent can be computationally challenging. This becomes especially difficult with fine or moderate resolution raster data (e.g. Landsat at 30m resolution).
+
+This section briefly outlines our process so far... I only had a chance to get started with creating an instance and getting a basic (and inefficient) script running. There are many improvements that can and should be made in terms of speeding this up and using a less memory.
+
 ### Setting up an instance
 
 #### Installing programs on instance
@@ -83,3 +90,6 @@ source py36/bin/activate
 gdalinfo --version  
 pip install "pygdal==2.4.0.4"      #match pygdal version with gdal version
 ```  
+### Getting geodiversity at point locations
+
+This Python script is our initial attempt at the analysis. Note that it is currently not very efficient and uses lots of memory!
