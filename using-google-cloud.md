@@ -38,7 +38,8 @@ _GDAL:_
 `sudo apt-get install libgdal-dev`  
 `sudo apt-get install python3-gdal`  
 `gdal-config –version` _(use returned version in place of 2.2.3.3 below)_   
-`sudo pip install pygdal==2.2.3.3` _(see https://stackoverflow.com/questions/32066828/install-gdal-in-  virtualenvwrapper-environment if error (use closest version listed instead)) _  
+`sudo pip install pygdal==2.2.3.3` 
+_(see https://stackoverflow.com/questions/32066828/install-gdal-in-virtualenvwrapper-environment if error (use closest version listed instead))_  
 
 _Other Python packages:_  
 `pip install numpy`  
@@ -50,8 +51,8 @@ _Other Python packages:_
 _Mount storage bucket:_  
 `deactivate`  
 `gcloud init` _(follow instructions here)_  
-`export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s`    
-`echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee   /etc/apt/sources.list.d/gcsfuse.list`  
+`export GCSFUSE_REPO=gcsfuse-`lsb_release -c -s``      
+`echo "deb http://packages.cloud.google.com/apt $GCSFUSE_REPO main" | sudo tee /etc/apt/sources.list.d/gcsfuse.list`  
 `curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`  
 `sudo apt-get update`  
 `sudo apt-get install gcsfuse`  
