@@ -33,9 +33,11 @@ D R A F T
 
 ### Python tips
 
-### MSU HPC
+### Systems
 
-### Google Cloud
+  [MSU HPC](using-msu-hpc-for-geospatial)
+
+  [Google Cloud](using-google-cloud)
 
 ### Links to other Lab Resources
 
