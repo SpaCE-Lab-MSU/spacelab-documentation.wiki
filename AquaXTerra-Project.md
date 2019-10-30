@@ -11,9 +11,11 @@ Summary document: https://docs.google.com/document/d/1VdCTJQWQMpjH-XY8roq57p4wE-
 
 main Git repository: https://github.com/aquaxterra (previous location https://github.com/qdread/aquaxterra)
 
+Quentin's Tutorial on used the HUC'd data for mapping:  (Google Drive) 
+
+https://drive.google.com/drive/folders/1JafHeCf9i_fHY6559Gcbo-PMYNDnZfEY
+
 ## Data
-
-
 
 For LT project, needed variables:
 
@@ -31,3 +33,5 @@ For LT project, needed variables:
   * LST = land surface temperature
   * NLCD = national land cover dataset
   * Modis Land Cover
+
+
