@@ -9,7 +9,7 @@ Google Drive: https://drive.google.com/drive/folders/0BwyNfk6B0e3KOGE2OTRxVXBtZ0
 
 Summary document: https://docs.google.com/document/d/1VdCTJQWQMpjH-XY8roq57p4wE-91eTqsHOPaBOlqLL0/edit
 
-main Git repository: https://github.com/qdread/aquaxterra
+main Git repository: https://github.com/aquaxterra (previous location https://github.com/qdread/aquaxterra)
 
 ## Data
 
