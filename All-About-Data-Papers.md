@@ -37,15 +37,17 @@ using Github: https://www.r-bloggers.com/data-on-github-the-easy-way-to-make-you
 
 https://www.zenodo.org/
 
+Meta-registry of repositories: https://re3data.org 
+_"a global registry of research data repositories that covers research data repositories from different academic disciplines."_
 
-Background Bibliography
+## Background Bibliography
 
-Motivation and Urgency for sharing data: 
+_Motivation and Urgency for sharing data: _
 
-The Conundrum of Sharing Research Data Christine L. Borgman UCLA Department of Information Studies. JOURNAL OF THE AMERICAN SOCIETY FOR INFORMATION SCIENCE AND TECHNOLOGY—June 2012 DOI: 10.1002/asi
+_The Conundrum of Sharing Research Data_ Christine L. Borgman UCLA Department of Information Studies. JOURNAL OF THE AMERICAN SOCIETY FOR INFORMATION SCIENCE AND TECHNOLOGY—June 2012 DOI: 10.1002/asi
 
 
-Ten Simple Rules for Reproducible Computational Research.  Sandve GK, Nekrutenko A, Taylor J, Hovig E (2013)  PLoS Comput Biol 9(10): e1003285. https://doi.org/10.1371/journal.pcbi.1003285
+_Ten Simple Rules for Reproducible Computational Research_.  Sandve GK, Nekrutenko A, Taylor J, Hovig E (2013)  PLoS Comput Biol 9(10): e1003285. https://doi.org/10.1371/journal.pcbi.1003285
 
 Rule 1: For Every Result, Keep Track of How It Was Produced
 Rule 2: Avoid Manual Data Manipulation Steps
