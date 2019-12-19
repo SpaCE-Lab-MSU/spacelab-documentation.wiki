@@ -16,12 +16,14 @@ From Ecology Society of America (ESA):
 https://esajournals.onlinelibrary.wiley.com/hub/journal/19399170/resources/data_paper_inst_ecy
 
 
-## Example Data Papers 
+## Example Data Papers and Data Sources 
 
 Some are linked in the above summaries
 
 https://www.earth-syst-sci-data.net/4/47/2012/essd-4-47-2012.html
 Database of diazotrophs in global ocean: abundance, biomass and nitrogen fixation rates
+
+MSU website hosting data for widely cited paper on fingerprint recognition: http://biometrics.cse.msu.edu/Publications/Databases/MSU_LFSS/
 
 ## Some Data Journals
 
