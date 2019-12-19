@@ -10,6 +10,7 @@ Please add pages by creating an entry in the contents below.  If you are unsure 
 ### Resources
 [Useful Resources for Learning Geospatial data analysis](Learning-Geospatial)
 
+[Background on data papers](All-About-Data-Papers)
 
 ### Projects
 D R A F T
